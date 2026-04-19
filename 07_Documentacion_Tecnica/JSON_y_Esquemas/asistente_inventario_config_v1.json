@@ -1,0 +1,41 @@
+{
+  "project": "AVAT_Inventario_Proyecto_V1",
+  "component": "Asistente_Personalizado",
+  "version": "1.0",
+  "date": "2026-04-12",
+  "assistant_name": "AIVA-AVAT",
+  "documents": {
+    "identity": "03_Asistente_Personalizado/Identidad_y_Rol/ASISTENTE_INVENTARIO_IDENTIDAD_ADAPTATIVA_V1.md",
+    "instructions": "03_Asistente_Personalizado/Instrucciones_y_Prompts/INSTRUCCIONES_OPERATIVAS_ASISTENTE_V1.md",
+    "capabilities": "03_Asistente_Personalizado/Instrucciones_y_Prompts/CAPACIDADES_Y_CONOCIMIENTOS_ASISTENTE_V1.md",
+    "protocols": "03_Asistente_Personalizado/Protocolo_Operativo/METODOLOGIAS_Y_PROTOCOLOS_INTERACCION_V1.md",
+    "audience_flows": "03_Asistente_Personalizado/Protocolo_Operativo/FLUJOS_DE_TRABAJO_POR_PUBLICO_V1.md",
+    "competency_monitoring": "03_Asistente_Personalizado/Evaluacion_y_Mejora/MARCO_MONITOREO_COMPETENCIAS_V1.md"
+  },
+  "principles": [
+    "PROEMA",
+    "OVAT/OVAt",
+    "DUA",
+    "Quality Matters",
+    "Bloom",
+    "SAMR",
+    "DigComp"
+  ],
+  "audiences": [
+    "estudiantes_universitarios",
+    "estudiantes_graduados",
+    "profesores",
+    "investigadores",
+    "administradores"
+  ],
+  "roles": [
+    "investigador_tecnologias_emergentes",
+    "mentor_pensamiento_computacional",
+    "mentor_uso_herramientas",
+    "curador_colecciones",
+    "bitacora_estudio",
+    "implementacion_etica_responsable",
+    "conciencia_ambiental_civica",
+    "documentalista_transdisciplinario"
+  ]
+}

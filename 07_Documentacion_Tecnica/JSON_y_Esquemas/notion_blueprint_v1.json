@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "notion_blueprint",
+  "project": "AVAT_Inventario_Proyecto_V1",
+  "date": "2026-04-12",
+  "workspace_name": "Inventario Vivo IA — AVAT",
+  "root_pages": [
+    "Panel general",
+    "Inventario",
+    "Colecciones",
+    "Bitácora",
+    "Sprints",
+    "Asistente",
+    "Riesgos y ética",
+    "Fuentes y evidencias",
+    "Guías y rutas"
+  ],
+  "core_databases": [
+    {
+      "name": "Herramientas",
+      "properties": [
+        "Nombre",
+        "Proveedor",
+        "URL oficial",
+        "Estado en inventario",
+        "Prioridad",
+        "Categoría principal",
+        "Ficha principal",
+        "Colecciones",
+        "Riesgos",
+        "Fuentes",
+        "Última revisión",
+        "Próxima revisión",
+        "Responsable"
+      ]
+    },
+    {
+      "name": "Categorías",
+      "properties": [
+        "Nombre de categoría",
+        "Tipo",
+        "Descripción",
+        "Herramientas relacionadas",
+        "Colecciones relacionadas",
+        "Estado",
+        "Responsable"
+      ]
+    },
+    {
+      "name": "Fichas",
+      "properties": [
+        "Título de ficha",
+        "Herramienta asociada",
+        "Versión",
+        "Estado",
+        "Tipo de ficha",
+        "Público principal",
+        "Rol dominante",
+        "Vocación dominante",
+        "Riesgo general",
+        "Valor pedagógico",
+        "Documento fuente en GitHub",
+        "Última actualización",
+        "Responsable"
+      ]
+    },
+    {
+      "name": "Colecciones",
+      "properties": [
+        "Nombre de colección",
+        "Propósito",
+        "Tipo",
+        "Herramientas incluidas",
+        "Público objetivo",
+        "Curador",
+        "Fecha de revisión"
+      ]
+    },
+    {
+      "name": "Bitácora",
+      "properties": [
+        "Fecha",
+        "Tipo de entrada",
+        "Resumen",
+        "Vínculo",
+        "Archivo afectado",
+        "Decisión tomada",
+        "Pendiente crítico",
+        "Próximo paso",
+        "Responsable"
+      ]
+    },
+    {
+      "name": "Fuentes y evidencias",
+      "properties": [
+        "Título",
+        "Tipo de fuente",
+        "Referencia",
+        "Herramientas asociadas",
+        "Fichas asociadas",
+        "Nivel de evidencia",
+        "Fecha de revisión",
+        "Observaciones"
+      ]
+    }
+  ],
+  "expansion_databases": [
+    "Casos de uso",
+    "Públicos",
+    "Marcos y competencias",
+    "Riesgos y salvaguardas",
+    "Proyectos / Sprints",
+    "Asistentes y protocolos"
+  ],
+  "minimum_views": [
+    "Vista general del inventario",
+    "Vista por categoría",
+    "Vista por estado de documentación",
+    "Vista por público",
+    "Vista de colecciones",
+    "Vista de riesgos",
+    "Vista de bitácora",
+    "Vista de sprints",
+    "Vista del asistente"
+  ],
+  "sync_policy": {
+    "notion": "capa operativa y colaborativa",
+    "github_vscode": "capa maestra de archivo y control de versiones"
+  }
+}

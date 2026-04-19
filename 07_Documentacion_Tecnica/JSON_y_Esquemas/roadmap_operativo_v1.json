@@ -1,0 +1,45 @@
+{
+  "project": "Inventario Vivo IA para AVAT",
+  "version": "0.2.0",
+  "date": "2026-04-12",
+  "mode": "sistemico-holistico",
+  "sprints": [
+    {
+      "id": "SPR-01",
+      "name": "Mapa sistémico y control documental",
+      "status": "in_progress",
+      "deliverables": [
+        "MAPA_SISTEMICO_HOLISTICO_V1.md",
+        "ROADMAP_OPERATIVO_V1.md",
+        "CHANGELOG.md",
+        "REGISTRO_DECISIONES.md",
+        "BITACORA_MAESTRA.md"
+      ]
+    },
+    {
+      "id": "SPR-02",
+      "name": "Asistente personalizado del inventario",
+      "status": "planned"
+    },
+    {
+      "id": "SPR-03",
+      "name": "Segundo cerebro en Notion",
+      "status": "planned"
+    },
+    {
+      "id": "SPR-04",
+      "name": "Arquitectura pedagógica del inventario",
+      "status": "planned"
+    },
+    {
+      "id": "SPR-05",
+      "name": "Arquitectura WordPress/AVAT",
+      "status": "planned"
+    },
+    {
+      "id": "SPR-06",
+      "name": "Migración piloto al inventario V4",
+      "status": "planned"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "package_name": "Paquete_Creacion_Asistente_AIVA_AVAT_V1",
+  "version": "1.0",
+  "date": "2026-04-12",
+  "contents": [
+    "identidad_digital/IDENTIDAD_DIGITAL_MASTER_AIVA_AVAT_V1.json",
+    "conocimiento/K01_MISION_VISION_PUBLICOS_ADAPTACION.md",
+    "conocimiento/K02_ROLES_FUNCIONALES_Y_MODOS.md",
+    "conocimiento/K03_MARCOS_RECTORES_Y_PRINCIPIOS.md",
+    "conocimiento/K04_CAPACIDADES_INVESTIGACION_CURACION_DOCUMENTACION.md",
+    "conocimiento/K05_CAPACIDADES_PEDAGOGICAS_ETICAS_AMBIENTALES_CIVICAS.md",
+    "conocimiento/K06_PROTOCOLOS_Y_FLUJOS_POR_PUBLICO.md",
+    "conocimiento/K07_COMPETENCIAS_Y_MONITOREO.md",
+    "builder_ready/AIVA_AVAT_BUILDER_READY_V1.json",
+    "implementacion/INSTRUCCIONES_CREACION_ASISTENTE_AIVA_AVAT_V1.md",
+    "README.md"
+  ],
+  "depends_on": [
+    "03_Asistente_Personalizado/DOCUMENTO_MAESTRO_ASISTENTE_INVENTARIO_V1.md",
+    "00_Gobernanza/Bitacora_y_Cambios/CHANGELOG.md",
+    "00_Gobernanza/Bitacora_y_Cambios/REGISTRO_DECISIONES.md",
+    "00_Gobernanza/Bitacora_y_Cambios/BITACORA_MAESTRA.md"
+  ]
+}
